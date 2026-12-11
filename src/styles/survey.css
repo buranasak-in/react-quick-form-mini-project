@@ -181,12 +181,12 @@
   }
 
   .radio-item:hover {
-    background-color: rgba(252, 248, 238, 0.88);
+    background-color: rgba(250, 242, 223, 0.644);
     border-color: rgba(255, 252, 244, 0.98);
   }
 
   .radio-item--selected {
-    background-color: rgba(251, 245, 230, 0.94);
+    background-color: rgba(250, 242, 223, 0.94);
     border-color: rgba(24, 24, 27, 0.52);
     box-shadow:
       0 8px 20px -10px rgba(24, 24, 27, 0.18),
